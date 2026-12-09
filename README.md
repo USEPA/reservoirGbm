@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 Citation for paper in review (6/16/2020):
 
 Beaulieu, J. J., S. Waldo, A. D. Balz, W. Barnett, M. C. Platz, and K. M. White. 2020. Methane and carbon dioxide emissions from reservoirs: controls and upscaling. Journal of Geophysical Research-Biogeosciences.
